@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="1199" height="672" alt="IMG_0983" src="https://github.com/user-attachments/assets/5bbda1b3-4e36-4203-9fd9-322865dc1e8b" />
+
 
 <!--
 **odyssey-duo/odyssey-duo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
